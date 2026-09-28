@@ -1,0 +1,15 @@
+{
+  "Flatten": {
+    "output_shape": "(None, 784)",
+    "params": 0
+  },
+  "Dense (ReLU)": {
+    "output_shape": "(None, 64)",
+    "params": 50240
+  },
+  "Dense (Softmax)": {
+    "output_shape": "(None, 10)",
+    "params": 650
+  },
+  "Total params": 50890
+}
